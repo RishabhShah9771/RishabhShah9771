@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="322" viewBox="0 0 920 322" role="img" aria-labelledby="title desc">
+<title id="title">About Rishabh Shah</title><desc id="desc">Frontend-focused software developer in Ontario, Canada. 3+ years of professional experience. React, Next.js and TypeScript. Fintech modernization at HCLTech; Java and Spring Boot full-stack assignment.</desc>
+<rect x="1" y="1" width="918" height="320" rx="22" fill="#F7F8FC" stroke="#D0D9E7"/>
+<text x="24" y="31" fill="#216C70" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="start">ABOUT / ENGINEERING PROFILE</text>
+<text x="24" y="65" fill="#25324A" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" text-anchor="start">Design-minded. Performance-driven.</text>
+<text x="24" y="90" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" text-anchor="start">Building accessible, maintainable web applications.</text>
+<rect x="24" y="110" width="430" height="84" rx="12" fill="#FFFFFF" stroke="#D0D9E7"/>
+<rect x="36" y="123" width="39" height="39" rx="9" fill="#E6F1EE"/>
+<text x="55.5" y="149" fill="#216C70" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle">01</text>
+<text x="87" y="134" fill="#25324A" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" text-anchor="start">Frontend architecture</text>
+<text x="87" y="155" fill="#216C70" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="start">React · Next.js · TypeScript</text>
+<text x="87" y="175" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" text-anchor="start">Reusable components and scalable state</text>
+<rect x="466" y="110" width="430" height="84" rx="12" fill="#FFFFFF" stroke="#D0D9E7"/>
+<rect x="478" y="123" width="39" height="39" rx="9" fill="#E6F1EE"/>
+<text x="497.5" y="149" fill="#3A538E" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle">02</text>
+<text x="529" y="134" fill="#25324A" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" text-anchor="start">Performance engineering</text>
+<text x="529" y="155" fill="#3A538E" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="start">Lazy loading · Bundle optimization</text>
+<text x="529" y="175" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" text-anchor="start">Fast, responsive user experiences</text>
+<rect x="24" y="204" width="430" height="84" rx="12" fill="#FFFFFF" stroke="#D0D9E7"/>
+<rect x="36" y="217" width="39" height="39" rx="9" fill="#E6F1EE"/>
+<text x="55.5" y="243" fill="#865438" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle">03</text>
+<text x="87" y="228" fill="#25324A" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" text-anchor="start">Full-stack development</text>
+<text x="87" y="249" fill="#865438" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="start">REST · GraphQL · Java · Node.js</text>
+<text x="87" y="269" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" text-anchor="start">Fintech and Spring Boot experience</text>
+<rect x="466" y="204" width="430" height="84" rx="12" fill="#FFFFFF" stroke="#D0D9E7"/>
+<rect x="478" y="217" width="39" height="39" rx="9" fill="#E6F1EE"/>
+<text x="497.5" y="243" fill="#216C70" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle">04</text>
+<text x="529" y="228" fill="#25324A" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" text-anchor="start">Quality &amp; delivery</text>
+<text x="529" y="249" fill="#216C70" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="start">Accessibility · Testing · CI/CD</text>
+<text x="529" y="269" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" text-anchor="start">Thoughtful, reliable engineering</text>
+<text x="24" y="310" fill="#216C70" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="start">3+ years of professional experience</text>
+<text x="896" y="310" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="end">Ontario, Canada · Open to opportunities</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="454" viewBox="0 0 920 454" role="img" aria-labelledby="title desc">
+<title id="title">GitHub public repository overview</title><desc id="desc">43 public repositories, 42 original projects, 2 active in the last 90 days, 0 stars, 1 forks, 0 followers. Primary languages by repository count.</desc>
+<rect x="1" y="1" width="918" height="452" rx="22" fill="#212D40" stroke="#43556F"/>
+<text x="24" y="30" fill="#9BD2CA" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="start">01 / GITHUB INSIGHTS</text>
+<text x="24" y="64" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="700" text-anchor="start">GitHub at a glance</text>
+<rect x="716" y="24" width="180" height="30" rx="15" fill="#2B494D"/>
+<text x="806" y="44" fill="#9BD2CA" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="middle">AUTO-UPDATED</text>
+<text x="24" y="85" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" text-anchor="start">Public inventory · original projects · community</text>
+<rect x="24" y="101" width="284" height="98" rx="12" fill="#28374D" stroke="#43556F"/>
+<rect x="38" y="115" width="4" height="18" rx="2" fill="#9BD2CA"/>
+<text x="49" y="129" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start">Public repositories</text>
+<text x="40" y="166" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="700" text-anchor="start">43</text>
+<text x="41" y="185" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">All public owned repositories</text>
+<rect x="318" y="101" width="284" height="98" rx="12" fill="#28374D" stroke="#43556F"/>
+<rect x="332" y="115" width="4" height="18" rx="2" fill="#B7C9F0"/>
+<text x="343" y="129" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start">Original projects</text>
+<text x="334" y="166" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="700" text-anchor="start">42</text>
+<text x="335" y="185" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">Excludes forks and archived</text>
+<rect x="612" y="101" width="284" height="98" rx="12" fill="#28374D" stroke="#43556F"/>
+<rect x="626" y="115" width="4" height="18" rx="2" fill="#E6BEA5"/>
+<text x="637" y="129" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start">Recently active</text>
+<text x="628" y="166" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="700" text-anchor="start">2</text>
+<text x="629" y="185" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">Project pushes · last 90 days</text>
+<rect x="24" y="211" width="284" height="98" rx="12" fill="#28374D" stroke="#43556F"/>
+<rect x="38" y="225" width="4" height="18" rx="2" fill="#E6BEA5"/>
+<text x="49" y="239" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start">Stars received</text>
+<text x="40" y="276" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="700" text-anchor="start">0</text>
+<text x="41" y="295" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">Across public repositories</text>
+<rect x="318" y="211" width="284" height="98" rx="12" fill="#28374D" stroke="#43556F"/>
+<rect x="332" y="225" width="4" height="18" rx="2" fill="#B7C9F0"/>
+<text x="343" y="239" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start">Forks received</text>
+<text x="334" y="276" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="700" text-anchor="start">1</text>
+<text x="335" y="295" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">Across public repositories</text>
+<rect x="612" y="211" width="284" height="98" rx="12" fill="#28374D" stroke="#43556F"/>
+<rect x="626" y="225" width="4" height="18" rx="2" fill="#9BD2CA"/>
+<text x="637" y="239" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start">Followers</text>
+<text x="628" y="276" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="700" text-anchor="start">0</text>
+<text x="629" y="295" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">Public follower count</text>
+<text x="24" y="350" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" text-anchor="start">Primary project languages</text>
+<text x="24" y="373" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" text-anchor="start">Primary language by project count · 40 classified · 2 unclassified</text>
+<text x="24" y="406" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start">JavaScript</text>
+<rect x="220" y="394" width="497" height="17" rx="8" fill="#3A4B63"/>
+<rect x="220" y="394" width="485" height="17" rx="8" fill="#9BD2CA"/>
+<text x="896" y="407" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="end">39 · 97.5%</text>
+<text x="24" y="438" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start">TypeScript</text>
+<rect x="220" y="426" width="497" height="17" rx="8" fill="#3A4B63"/>
+<rect x="220" y="426" width="12" height="17" rx="8" fill="#B7C9F0"/>
+<text x="896" y="439" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="end">1 · 2.5%</text>
+</svg>

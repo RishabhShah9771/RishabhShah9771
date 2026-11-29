@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="434" viewBox="0 0 920 434" role="img" aria-labelledby="title desc">
+<title id="title">Recently updated public repositories</title><desc id="desc">LittleLemon, JavaScript, 2026-09-16; NameSorterApplication, JavaScript, 2026-09-06; PostListReactProject, JavaScript, 2025-08-26; ReactTypescriptBasicProject, TypeScript, 2025-08-22; ReactJestTestingApp, JavaScript, 2025-08-19</desc>
+<rect x="1" y="1" width="918" height="432" rx="22" fill="#212D40" stroke="#43556F"/>
+<text x="24" y="30" fill="#9BD2CA" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="start">02 / LATEST PROJECTS</text>
+<text x="24" y="64" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" text-anchor="start">Recently updated projects</text>
+<text x="896" y="62" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="end">Latest public pushes</text>
+<rect x="24" y="83" width="872" height="58" rx="11" fill="#28374D" stroke="#43556F"/>
+<rect x="36" y="94" width="36" height="36" rx="9" fill="#2B494D"/>
+<text x="54" y="117" fill="#9BD2CA" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="middle">01</text>
+<text x="87" y="106" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" text-anchor="start">LittleLemon</text>
+<text x="87" y="126" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" text-anchor="start">JavaScript</text>
+<text x="879" y="116" fill="#B7C9F0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="end">2026-09-16</text>
+<rect x="24" y="148" width="872" height="58" rx="11" fill="#28374D" stroke="#43556F"/>
+<rect x="36" y="159" width="36" height="36" rx="9" fill="#2B494D"/>
+<text x="54" y="182" fill="#9BD2CA" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="middle">02</text>
+<text x="87" y="171" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" text-anchor="start">NameSorterApplication</text>
+<text x="87" y="191" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" text-anchor="start">JavaScript</text>
+<text x="879" y="181" fill="#B7C9F0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="end">2026-09-06</text>
+<rect x="24" y="213" width="872" height="58" rx="11" fill="#28374D" stroke="#43556F"/>
+<rect x="36" y="224" width="36" height="36" rx="9" fill="#2B494D"/>
+<text x="54" y="247" fill="#9BD2CA" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="middle">03</text>
+<text x="87" y="236" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" text-anchor="start">PostListReactProject</text>
+<text x="87" y="256" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" text-anchor="start">JavaScript</text>
+<text x="879" y="246" fill="#B7C9F0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="end">2025-08-26</text>
+<rect x="24" y="278" width="872" height="58" rx="11" fill="#28374D" stroke="#43556F"/>
+<rect x="36" y="289" width="36" height="36" rx="9" fill="#2B494D"/>
+<text x="54" y="312" fill="#9BD2CA" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="middle">04</text>
+<text x="87" y="301" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" text-anchor="start">ReactTypescriptBasicProject</text>
+<text x="87" y="321" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" text-anchor="start">TypeScript</text>
+<text x="879" y="311" fill="#B7C9F0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="end">2025-08-22</text>
+<rect x="24" y="343" width="872" height="58" rx="11" fill="#28374D" stroke="#43556F"/>
+<rect x="36" y="354" width="36" height="36" rx="9" fill="#2B494D"/>
+<text x="54" y="377" fill="#9BD2CA" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="middle">05</text>
+<text x="87" y="366" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" text-anchor="start">ReactJestTestingApp</text>
+<text x="87" y="386" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" text-anchor="start">JavaScript</text>
+<text x="879" y="376" fill="#B7C9F0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="end">2025-08-19</text>
+</svg>

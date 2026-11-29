@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="446" height="180" viewBox="0 0 446 180" role="img" aria-label="React Patterns — React · JavaScript. Reusable component patterns. Composition and maintainable UI">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#28374D"/><stop offset="1" stop-color="#212D40"/></linearGradient></defs>
+<rect x="1" y="1" width="444" height="178" rx="16" fill="url(#bg)" stroke="#43556F"/>
+<rect x="17" y="17" width="51" height="51" rx="12" fill="#2B494D"/>
+<g transform="translate(21 21)" stroke="#9BD2CA" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7 15 8-15 8-15-8 15-8Zm-15 15 15 8 15-8M7 29l15 8 15-8"/></g>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="82" y="29" fill="#9BD2CA" font-size="11" font-weight="700">03 / FRONTEND ARCHITECTURE</text>
+<text x="82" y="56" fill="#EDF1F8" font-size="22" font-weight="700">React Patterns</text>
+<text x="18" y="90" fill="#B8C6DA" font-size="15">Reusable component patterns</text>
+<text x="18" y="112" fill="#B8C6DA" font-size="15">Composition and maintainable UI</text>
+<rect x="17" y="133" width="245" height="30" rx="8" fill="#3A4B63"/>
+<text x="29" y="152" fill="#B7C9F0" font-size="13" font-weight="700">React · JavaScript</text>
+<text x="424" y="152" fill="#9BD2CA" text-anchor="end" font-size="13" font-weight="700">VIEW CODE ↗</text>
+</g></svg>

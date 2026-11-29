@@ -1,0 +1,12 @@
+name = "rishabh-profile-refresh"
+main = "index.mjs"
+compatibility_date = "2025-08-01"
+workers_dev = true
+
+[vars]
+PROFILE_OWNER = "RishabhShah9771"
+PROFILE_REPO = "RishabhShah9771"
+PROFILE_BRANCH = "main"
+
+[observability]
+enabled = false

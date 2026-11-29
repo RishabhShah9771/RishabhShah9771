@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="182" height="54" viewBox="0 0 182 54" role="img" aria-label="Email: GET IN TOUCH">
+<rect x="1" y="1" width="180" height="52" rx="12" fill="#265B59" stroke="#D5F6EC" stroke-opacity=".45"/>
+<rect x="9" y="9" width="36" height="36" rx="8" fill="#FFFFFF" fill-opacity=".1"/>
+<g transform="translate(7 7)" stroke="#D5F6EC" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="12" width="20" height="16" rx="2"/><path d="m11 14 9 7 9-7"/></g>
+<text x="54" y="23" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Email</text>
+<text x="54" y="37" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing=".55" fill="#D5F6EC">GET IN TOUCH</text>
+<path d="m166 19 5 5-5 5" stroke="#D5F6EC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
