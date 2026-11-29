@@ -1,0 +1,21 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Dependencies and generated development files
+node_modules/
+*.log
+coverage/
+dist/
+
+# Environment variables
+.env
+.env.*
+
+# Webhook credentials and deployment caches
+.dev.vars
+.dev.vars.*
+.wrangler/
+*.pem
+*.key
+secrets.json
