@@ -1,0 +1,104 @@
+name: Refresh GitHub profile statistics
+run-name: Profile refresh · ${{ github.event_name == 'workflow_dispatch' && inputs.source == 'webhook' && 'GitHub webhook' || github.event_name }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: Refresh source
+        required: false
+        default: manual
+        type: string
+
+  schedule:
+    - cron: '2-57/5 * * * *'
+
+  repository_dispatch:
+    types: [profile-refresh]
+
+  fork:
+  watch:
+    types: [started]
+
+  push:
+    paths:
+      - 'README.md'
+      - 'scripts/generate_profile_stats.ts'
+      - 'scripts/profile-stats.test.ts'
+      - 'webhook/**'
+      - '.github/workflows/update-profile-stats.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-statistics
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    env:
+      PROFILE_OWNER: ${{ github.repository_owner }}
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+
+      - name: Verify TypeScript generator
+        run: node --test scripts/profile-stats.test.ts webhook/webhook.test.mjs
+
+      - name: Generate fresh profile statistics and graphics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/generate_profile_stats.ts
+
+      - name: Commit only changed generated files
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          # Remove known obsolete files.
+          git rm --ignore-unmatch -- \
+            scripts/generate_profile_stats.py \
+            github-stats-light.svg github-stats-dark.svg \
+            github-activity-light.svg github-activity-dark.svg \
+            projects-light.png projects-dark.png \
+            assets/portfolio.svg assets/linkedin.svg assets/email.svg
+
+          # Remove duplicated artwork only if identical.
+          for file in profile-banner-dark.png profile-banner-light.png \
+            engineering-highlights-dark.png engineering-highlights-light.png \
+            tech-stack-dark.png tech-stack-light.png; do
+            if [[ -f "$file" && -f "assets/static/$file" ]] && cmp -s "$file" "assets/static/$file"; then
+              git rm --ignore-unmatch -- "$file"
+            fi
+          done
+
+          # Stage generated additions, updates and deletions.
+          git add -A -- README.md assets/generated
+
+          # Avoid unnecessary commits.
+          if git diff --cached --quiet; then
+            echo "Profile is already up to date."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git commit -m "Refresh GitHub profile statistics"
+          git pull --rebase origin "$DEFAULT_BRANCH"
+          git push origin "HEAD:$DEFAULT_BRANCH"
