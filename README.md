@@ -1,3 +1,4 @@
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/static/profile-banner-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="./assets/static/profile-banner-light.png">
@@ -23,17 +24,19 @@
   <img src="./assets/generated/about-light.svg" width="100%" alt="Engineering focus: frontend architecture, performance, full-stack development, quality and delivery. Ontario, Canada.">
 </picture>
 
-I'm a **frontend-focused software developer** with 3+ years of professional experience in React, Next.js and TypeScript. At HCLTech, I helped modernize fintech applications, develop reusable components and integrate APIs, with hands-on full-stack experience in Java and Spring Boot.
+I'm a **frontend-focused software developer** with 3+ years of professional experience building scalable, accessible and high-performance enterprise SaaS applications using React, Next.js, TypeScript and JavaScript.
+
+At HCLTech, I modernized global fintech applications, developed reusable component libraries and integrated REST and GraphQL APIs, with hands-on full-stack experience using Java, Spring Boot, Node.js, Express.js and SQL.
 
 ## Engineering impact
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/static/engineering-highlights-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/static/engineering-highlights-light.png">
-  <img src="./assets/static/engineering-highlights-light.png" width="100%" alt="99% page-load reduction at HCLTech, 30% application performance improvement and 20% faster deployments.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/engineering-highlights-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/generated/engineering-highlights-light.svg">
+  <img src="./assets/generated/engineering-highlights-light.svg" width="100%" alt="Over 50% page load reduction, 30% application performance improvement and 20% deployment time reduction at HCLTech.">
 </picture>
 
-<sub>Page-load optimization: code splitting, lazy loading, Webpack and rendering improvements. Additional engineering work: Webpack and MySQL optimization, performance improvements and delivery efficiency.</sub>
+<sub>Achieved through code splitting, lazy loading, Webpack bundle optimization, efficient data fetching, rendering improvements and Jenkins CI/CD optimization.</sub>
 
 ## Featured projects
 
@@ -54,13 +57,13 @@ I'm a **frontend-focused software developer** with 3+ years of professional expe
 ## Technical toolkit
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/static/tech-stack-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/static/tech-stack-light.png">
-  <img src="./assets/static/tech-stack-light.png" width="100%" alt="React, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind, Sass, Material UI, Ant Design, Figma, Framer Motion, Redux Toolkit, Context API, React Router, GraphQL, Apollo Client, Chart.js, Node.js, Express, Java, Spring Boot, MySQL, PostgreSQL, Jest, Cypress, Testing Library, Vitest, Selenium, ESLint, Webpack, Vite, Git, GitHub Actions, Jenkins, Docker and AWS.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/tech-stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/generated/tech-stack-light.svg">
+  <img src="./assets/generated/tech-stack-light.svg" width="100%" alt="React, Next.js, TypeScript, JavaScript, Angular, RxJS, Redux Toolkit, Context API, React Hooks, Tailwind CSS, SCSS, Material UI, Node.js, Express.js, Java, Spring Boot, C#, .NET, RESTful APIs, GraphQL, Apollo Client, MySQL, PostgreSQL, SQL Server, Jest, Cypress, Vitest, Selenium, AWS, Docker and CI/CD.">
 </picture>
 
 <p align="center">
-  <code>Angular</code> · <code>RxJS</code> · <code>TanStack Query</code> · <code>REST APIs</code> · <code>SQL Server</code> · <code>WCAG</code>
+  <sub>Continuously expanding my knowledge of modern frontend and full-stack development, including TanStack Query.</sub>
 </p>
 
 ## GitHub at a glance
@@ -73,7 +76,7 @@ I'm a **frontend-focused software developer** with 3+ years of professional expe
 
 <!-- PROFILE_SUMMARY:START -->
 
-<sub>Repository snapshot: Nov 30, 2026 UTC · Automatically refreshed from the GitHub API.</sub>
+<sub>Repository snapshot: Nov 29, 2026 UTC · Automatically refreshed from the GitHub API.</sub>
 
 <!-- PROFILE_SUMMARY:END -->
 
