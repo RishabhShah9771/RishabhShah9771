@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="462" viewBox="0 0 920 462" role="img" aria-labelledby="title desc">
+<title id="title">Technical toolkit</title><desc id="desc">React, Next.js, TypeScript, JavaScript, Angular, RxJS, Java, Spring Boot, Node.js, Express.js, C# and .NET, state management, testing, databases, AWS and CI/CD.</desc>
+<rect x="1" y="1" width="918" height="460" rx="22" fill="#F7F8FC" stroke="#D0D9E7"/>
+<rect x="24" y="16" width="430" height="130" rx="12" fill="#FFFFFF" stroke="#D0D9E7"/>
+<rect x="38" y="29" width="4" height="23" rx="2" fill="#3A538E"/>
+<text x="51" y="47" fill="#25324A" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" text-anchor="start">Frontend</text>
+<text x="42" y="75" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start">React · Next.js (SSR) · TypeScript · JavaScript</text>
+<text x="42" y="97" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start">HTML5 · CSS3 · React Hooks</text>
+<text x="42" y="119" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start">Angular (familiarity)</text>
+<rect x="466" y="16" width="430" height="130" rx="12" fill="#FFFFFF" stroke="#D0D9E7"/>
+<rect x="480" y="29" width="4" height="23" rx="2" fill="#865438"/>
+<text x="493" y="47" fill="#25324A" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" text-anchor="start">UI &amp; design</text>
+<text x="484" y="75" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start">Tailwind CSS · SCSS · Material UI (MUI)</text>
+<text x="484" y="97" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start">Ant Design · Figma · Framer Motion</text>
+<text x="484" y="119" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start">Responsive UI · WCAG</text>
+<rect x="24" y="160" width="430" height="130" rx="12" fill="#FFFFFF" stroke="#D0D9E7"/>
+<rect x="38" y="173" width="4" height="23" rx="2" fill="#216C70"/>
+<text x="51" y="191" fill="#25324A" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" text-anchor="start">State &amp; APIs</text>
+<text x="42" y="219" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start">Redux Toolkit · Context API · RxJS</text>
+<text x="42" y="241" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start">RESTful APIs · GraphQL · Apollo Client</text>
+<text x="42" y="263" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start">React Router · Chart.js</text>
+<rect x="466" y="160" width="430" height="130" rx="12" fill="#FFFFFF" stroke="#D0D9E7"/>
+<rect x="480" y="173" width="4" height="23" rx="2" fill="#3A538E"/>
+<text x="493" y="191" fill="#25324A" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" text-anchor="start">Backend &amp; data</text>
+<text x="484" y="219" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start">Java · Spring Boot · Node.js · Express.js</text>
+<text x="484" y="241" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start">C# / .NET · SQL · MySQL</text>
+<text x="484" y="263" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start">PostgreSQL · SQL Server</text>
+<rect x="24" y="304" width="430" height="130" rx="12" fill="#FFFFFF" stroke="#D0D9E7"/>
+<rect x="38" y="317" width="4" height="23" rx="2" fill="#216C70"/>
+<text x="51" y="335" fill="#25324A" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" text-anchor="start">Testing &amp; quality</text>
+<text x="42" y="363" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start">Jest · React Testing Library · Cypress</text>
+<text x="42" y="385" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start">Vitest · Selenium · ESLint</text>
+<text x="42" y="407" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start">Unit testing · Code reviews</text>
+<rect x="466" y="304" width="430" height="130" rx="12" fill="#FFFFFF" stroke="#D0D9E7"/>
+<rect x="480" y="317" width="4" height="23" rx="2" fill="#865438"/>
+<text x="493" y="335" fill="#25324A" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" text-anchor="start">Build, cloud &amp; CI/CD</text>
+<text x="484" y="363" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start">Webpack · Vite · Docker · Git / GitHub</text>
+<text x="484" y="385" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start">GitHub Actions · Jenkins · AWS</text>
+<text x="484" y="407" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" text-anchor="start">EC2 · S3 · Lambda · Postman · Jira</text>
+</svg>

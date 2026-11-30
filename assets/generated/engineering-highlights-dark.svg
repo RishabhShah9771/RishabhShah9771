@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="148" viewBox="0 0 920 148" role="img" aria-labelledby="title desc">
+<title id="title">Engineering impact</title><desc id="desc">HCLTech: over 50% reduction in page load time, 30% application performance improvement, and 20% reduction in deployment time.</desc>
+<rect x="1" y="1" width="918" height="146" rx="22" fill="#212D40" stroke="#43556F"/>
+<rect x="24" y="16" width="284" height="116" rx="12" fill="#28374D" stroke="#43556F"/>
+<rect x="38" y="29" width="4" height="28" rx="2" fill="#9BD2CA"/>
+<text x="51" y="54" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start">50%+</text>
+<text x="40" y="83" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" text-anchor="start">Page load reduction</text>
+<text x="40" y="107" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" text-anchor="start">Code splitting and lazy loading</text>
+<rect x="318" y="16" width="284" height="116" rx="12" fill="#28374D" stroke="#43556F"/>
+<rect x="332" y="29" width="4" height="28" rx="2" fill="#B7C9F0"/>
+<text x="345" y="54" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start">30%</text>
+<text x="334" y="83" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" text-anchor="start">Performance improvement</text>
+<text x="334" y="107" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" text-anchor="start">Data fetching and rendering</text>
+<rect x="612" y="16" width="284" height="116" rx="12" fill="#28374D" stroke="#43556F"/>
+<rect x="626" y="29" width="4" height="28" rx="2" fill="#E6BEA5"/>
+<text x="639" y="54" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start">20%</text>
+<text x="628" y="83" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" text-anchor="start">Deployment time reduction</text>
+<text x="628" y="107" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" text-anchor="start">Jenkins CI/CD optimization</text>
+</svg>
