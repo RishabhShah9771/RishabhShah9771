@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="454" viewBox="0 0 920 454" role="img" aria-labelledby="title desc">
-<title id="title">GitHub public repository overview</title><desc id="desc">43 public repositories, 42 original projects, 2 active in the last 90 days, 0 stars, 1 forks, 0 followers. Primary languages by repository count.</desc>
+<title id="title">GitHub public repository overview</title><desc id="desc">43 public repositories, 42 original projects, 3 active in the last 90 days, 0 stars, 1 forks, 0 followers. Primary languages by repository count.</desc>
 <rect x="1" y="1" width="918" height="452" rx="22" fill="#F7F8FC" stroke="#D0D9E7"/>
 <text x="24" y="30" fill="#216C70" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="start">01 / GITHUB INSIGHTS</text>
 <text x="24" y="64" fill="#25324A" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="700" text-anchor="start">GitHub at a glance</text>
@@ -19,7 +19,7 @@
 <rect x="612" y="101" width="284" height="98" rx="12" fill="#FFFFFF" stroke="#D0D9E7"/>
 <rect x="626" y="115" width="4" height="18" rx="2" fill="#865438"/>
 <text x="637" y="129" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start">Recently active</text>
-<text x="628" y="166" fill="#25324A" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="700" text-anchor="start">2</text>
+<text x="628" y="166" fill="#25324A" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="700" text-anchor="start">3</text>
 <text x="629" y="185" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">Project pushes · last 90 days</text>
 <rect x="24" y="211" width="284" height="98" rx="12" fill="#FFFFFF" stroke="#D0D9E7"/>
 <rect x="38" y="225" width="4" height="18" rx="2" fill="#865438"/>
@@ -37,13 +37,13 @@
 <text x="628" y="276" fill="#25324A" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="700" text-anchor="start">0</text>
 <text x="629" y="295" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">Public follower count</text>
 <text x="24" y="350" fill="#25324A" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" text-anchor="start">Primary project languages</text>
-<text x="24" y="373" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" text-anchor="start">Primary language by project count · 40 classified · 2 unclassified</text>
+<text x="24" y="373" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" text-anchor="start">Primary language by project count · 41 classified · 1 unclassified</text>
 <text x="24" y="406" fill="#25324A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start">JavaScript</text>
 <rect x="220" y="394" width="497" height="17" rx="8" fill="#E2E8F0"/>
 <rect x="220" y="394" width="485" height="17" rx="8" fill="#216C70"/>
-<text x="896" y="407" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="end">39 · 97.5%</text>
+<text x="896" y="407" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="end">40 · 97.6%</text>
 <text x="24" y="438" fill="#25324A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start">TypeScript</text>
 <rect x="220" y="426" width="497" height="17" rx="8" fill="#E2E8F0"/>
 <rect x="220" y="426" width="12" height="17" rx="8" fill="#3A538E"/>
-<text x="896" y="439" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="end">1 · 2.5%</text>
+<text x="896" y="439" fill="#52627A" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="end">1 · 2.4%</text>
 </svg>
