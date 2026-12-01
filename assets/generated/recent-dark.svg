@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="434" viewBox="0 0 920 434" role="img" aria-labelledby="title desc">
-<title id="title">Recently updated public repositories</title><desc id="desc">finsight, CSS, 2026-12-01; ReactCrudOperations, JavaScript, 2026-11-30; LittleLemon, JavaScript, 2026-09-16; NameSorterApplication, JavaScript, 2026-09-06; PostListReactProject, JavaScript, 2025-08-26</desc>
+<title id="title">Recently updated public repositories</title><desc id="desc">finsight, TypeScript, 2026-12-01; ReactCrudOperations, JavaScript, 2026-11-30; LittleLemon, JavaScript, 2026-09-16; NameSorterApplication, JavaScript, 2026-09-06; PostListReactProject, JavaScript, 2025-08-26</desc>
 <rect x="1" y="1" width="918" height="432" rx="22" fill="#212D40" stroke="#43556F"/>
 <text x="24" y="30" fill="#9BD2CA" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="start">02 / LATEST PROJECTS</text>
 <text x="24" y="64" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" text-anchor="start">Recently updated projects</text>
@@ -8,7 +8,7 @@
 <rect x="36" y="94" width="36" height="36" rx="9" fill="#2B494D"/>
 <text x="54" y="117" fill="#9BD2CA" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="middle">01</text>
 <text x="87" y="106" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" text-anchor="start">finsight</text>
-<text x="87" y="126" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" text-anchor="start">CSS</text>
+<text x="87" y="126" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" text-anchor="start">TypeScript</text>
 <text x="879" y="116" fill="#B7C9F0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="end">2026-12-01</text>
 <rect x="24" y="148" width="872" height="58" rx="11" fill="#28374D" stroke="#43556F"/>
 <rect x="36" y="159" width="36" height="36" rx="9" fill="#2B494D"/>
