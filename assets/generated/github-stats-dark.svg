@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="454" viewBox="0 0 920 454" role="img" aria-labelledby="title desc">
-<title id="title">GitHub public repository overview</title><desc id="desc">44 public repositories, 43 original projects, 4 active in the last 90 days, 0 stars, 1 forks, 0 followers. Primary languages by repository count.</desc>
+<title id="title">GitHub public repository overview</title><desc id="desc">44 public repositories, 43 original projects, 3 active in the last 90 days, 0 stars, 1 forks, 0 followers. Primary languages by repository count.</desc>
 <rect x="1" y="1" width="918" height="452" rx="22" fill="#212D40" stroke="#43556F"/>
 <text x="24" y="30" fill="#9BD2CA" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="start">01 / GITHUB INSIGHTS</text>
 <text x="24" y="64" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="700" text-anchor="start">GitHub at a glance</text>
@@ -19,7 +19,7 @@
 <rect x="612" y="101" width="284" height="98" rx="12" fill="#28374D" stroke="#43556F"/>
 <rect x="626" y="115" width="4" height="18" rx="2" fill="#E6BEA5"/>
 <text x="637" y="129" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="start">Recently active</text>
-<text x="628" y="166" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="700" text-anchor="start">4</text>
+<text x="628" y="166" fill="#EDF1F8" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="700" text-anchor="start">3</text>
 <text x="629" y="185" fill="#B8C6DA" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">Project pushes · last 90 days</text>
 <rect x="24" y="211" width="284" height="98" rx="12" fill="#28374D" stroke="#43556F"/>
 <rect x="38" y="225" width="4" height="18" rx="2" fill="#E6BEA5"/>
